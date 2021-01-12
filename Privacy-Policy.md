@@ -9,6 +9,7 @@ If you choose to use TwidereX, then you agree to the collection and use of infor
 The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible at TwidereX unless otherwise defined in this Privacy Policy.
 
 **Twitter**
+
 TwidereX is a client app which supports Twitter and other platforms in the future. TwidereX sends requests to Twitter’s service for its functionality. Please read Twitter’s privacy policy for more details on what they may do with that data.
 
 **Information Collection and Use**
